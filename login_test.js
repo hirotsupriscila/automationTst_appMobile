@@ -1,23 +1,18 @@
 Feature('login');
+const {I, login_page, home_page} = inject()
 
-Scenario('Login with sucess',  ({ I }) => {
-    I.click("~email");
-    I.clearField("~email");
-    I.appendField("~email", "teste@teste.com");    
-    I.fillField('~senha','123456')
-    //click enter
-    I.tap('~entrar')
+Scenario('Login with sucess',  ({ }) => {
+    login_page.doLogin('teste@teste.com', '123456')
     //check
-    I.waitForElement('~codigo', 3)
-    I.seeElement('~codigo')
+    home_page.homeWait(3)
+    home_page.checkLoginSuccess
+
 });
 
-Scenario('Login with error',  ({ I }) => {
-    I.fillField('~email','teste@error.com')
-    I.fillField('~senha','123456')
-    //click enter
-    I.tap('~entrar')
+Scenario('Login with error',  ({ }) => {
+    login_page.doLogin('teste@error.com', '123456')
     //check
-    I.waitForElement('~lognFail', 3)
-    I.seeElement('~lognFail')
+    login_page.loginWait(3)
+    login_page.checkLoginError
+
 });

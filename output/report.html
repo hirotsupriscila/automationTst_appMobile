@@ -1167,8 +1167,8 @@ body {
   <header class="report-header">
     <h1>CodeceptJS Test Report v3.7.6</h1>
     <div class="report-meta">
-      <span>Generated: 2026-04-09T14:24:36.404Z</span>
-      <span>Duration: 22.58s</span>
+      <span>Generated: 2026-04-11T18:02:32.860Z</span>
+      <span>Duration: 9.50s</span>
     </div>
   </header>
 
@@ -1193,11 +1193,11 @@ body {
       <div class="stats-cards">
         <div class="stat-card total">
           <h3>Total</h3>
-          <span class="stat-number">2</span>
+          <span class="stat-number">1</span>
         </div>
         <div class="stat-card passed">
           <h3>Passed</h3>
-          <span class="stat-number">2</span>
+          <span class="stat-number">1</span>
         </div>
         <div class="stat-card failed">
           <h3>Failed</h3>
@@ -1225,7 +1225,7 @@ body {
         <script>
           // Pie chart data will be rendered by JavaScript
           window.chartData = {
-            passed: 2,
+            passed: 1,
             failed: 0,
             pending: 0
           };
@@ -1303,28 +1303,38 @@ body {
                 
           <section class="feature-group">
             <h3 class="feature-group-title" onclick="toggleFeatureGroup('login')">
-              login
+              Login
               <span class="toggle-icon">▼</span>
             </h3>
             <div class="feature-tests" id="feature-login">
               
-                  <div class="test-item passed" id="test-42d26325" data-feature="login" data-status="passed" data-tags="" data-retries="0" data-type="regular">
-                    <div class="test-header" onclick="toggleTestDetails('test-42d26325')">
+                  <div class="test-item passed bdd-test" id="test-dd4aadbe" data-feature="Login" data-status="passed" data-tags="" data-retries="0" data-type="bdd">
+                    <div class="test-header" onclick="toggleTestDetails('test-dd4aadbe')">
                       <span class="test-status passed">●</span>
                       <div class="test-info">
-                        <h3 class="test-title">Login with sucess</h3>
+                        <h3 class="test-title">Scenario: Login with sucess</h3>
                         <div class="test-meta-line">
                           
-                          <span class="test-uid">2G6Zav8HQZWJ1fmEJ6J4adrqL6dLmwGc726pANacad</span>
+                          <span class="test-uid">xNHdu43lQpOYTh_Brcg5NOYeryNGq+6MYCcLfQoYRC</span>
                           <span class="test-duration">0ms</span>
                           
-                          
+                          <span class="bdd-badge">Gherkin</span>
                         </div>
                       </div>
                     </div>
-                    <div class="test-details" id="details-test-42d26325">
+                    <div class="test-details" id="details-test-dd4aadbe">
                       
                       
+      <div class="bdd-feature-section">
+        <h4>Feature Information:</h4>
+        <div class="feature-info">
+          <div class="feature-name">Feature: Login</div>
+          
+          
+          <div class="feature-file">File: /Users/priscilahirotsu/pessoal/estudo/projetos/automationTst_appMobile/features/basic.feature</div>
+        </div>
+      </div>
+    
                       
                       
       <div class="metadata-section">
@@ -1336,122 +1346,47 @@ body {
                       
                       
                       
-      <div class="steps-section">
-        <h4>Steps:</h4>
-        <div class="steps-list">
-        <div class="step-item success">
+      <div class="bdd-steps-section">
+        <h4>Scenario Steps:</h4>
+        <div class="bdd-steps-list">
+        <div class="bdd-step-item success">
           <span class="step-status success">●</span>
-          <span class="step-title">I.click("~email")</span>
-          <span class="step-duration">831ms</span>
+          <span class="bdd-keyword">Given</span>
+          <span class="bdd-step-text">I fill email</span>
+          <span class="step-duration">0ms</span>
+          
         </div>
       
-        <div class="step-item success">
+        <div class="bdd-step-item success">
           <span class="step-status success">●</span>
-          <span class="step-title">I.clearField("~email")</span>
-          <span class="step-duration">294ms</span>
+          <span class="bdd-keyword">And</span>
+          <span class="bdd-step-text">I fill password</span>
+          <span class="step-duration">0ms</span>
+          
         </div>
       
-        <div class="step-item success">
+        <div class="bdd-step-item success">
           <span class="step-status success">●</span>
-          <span class="step-title">I.appendField("~email", "teste@teste.com")</span>
-          <span class="step-duration">838ms</span>
+          <span class="bdd-keyword">When</span>
+          <span class="bdd-step-text">I tap on Entrar</span>
+          <span class="step-duration">0ms</span>
+          
         </div>
       
-        <div class="step-item success">
+        <div class="bdd-step-item success">
           <span class="step-status success">●</span>
-          <span class="step-title">I.fillField("~senha", "123456")</span>
-          <span class="step-duration">1.16s</span>
+          <span class="bdd-keyword">And</span>
+          <span class="bdd-step-text">I wait for element</span>
+          <span class="step-duration">0ms</span>
+          
         </div>
       
-        <div class="step-item success">
+        <div class="bdd-step-item success">
           <span class="step-status success">●</span>
-          <span class="step-title">I.tap("~entrar")</span>
-          <span class="step-duration">626ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.waitForElement("~codigo", 3)</span>
-          <span class="step-duration">251ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.seeElement("~codigo")</span>
-          <span class="step-duration">387ms</span>
-        </div>
-      </div>
-      </div>
-    
-                      
-                    </div>
-                  </div>
-                
-                  <div class="test-item passed" id="test-9cd550ac" data-feature="login" data-status="passed" data-tags="" data-retries="0" data-type="regular">
-                    <div class="test-header" onclick="toggleTestDetails('test-9cd550ac')">
-                      <span class="test-status passed">●</span>
-                      <div class="test-info">
-                        <h3 class="test-title">Login with error</h3>
-                        <div class="test-meta-line">
-                          
-                          <span class="test-uid">FRAbDcaqiRREfwnl39ZNpnqEda1CYZ17e3t2RSI0ve</span>
-                          <span class="test-duration">0ms</span>
-                          
-                          
-                        </div>
-                      </div>
-                    </div>
-                    <div class="test-details" id="details-test-9cd550ac">
-                      
-                      
-                      
-                      
-      <div class="metadata-section">
-        <h4>Metadata:</h4>
-        <div class="metadata-list"><div class="meta-item"><span class="meta-key">conditionalRetries:</span> <span class="meta-value">3</span></div></div>
-      </div>
-    
-                      
-                      
-                      
-                      
-      <div class="steps-section">
-        <h4>Steps:</h4>
-        <div class="steps-list">
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.click("~email")</span>
-          <span class="step-duration">778ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.clearField("~email")</span>
-          <span class="step-duration">266ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.appendField("~email", "teste@error.com")</span>
-          <span class="step-duration">819ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.fillField("~senha", "123456")</span>
-          <span class="step-duration">1.14s</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.tap("~entrar")</span>
-          <span class="step-duration">897ms</span>
-        </div>
-      
-        <div class="step-item success">
-          <span class="step-status success">●</span>
-          <span class="step-title">I.waitForElement("~lognFail", 3)</span>
-          <span class="step-duration">91ms</span>
+          <span class="bdd-keyword">Then</span>
+          <span class="bdd-step-text">I see the Salvar button</span>
+          <span class="step-duration">0ms</span>
+          
         </div>
       </div>
       </div>
@@ -1482,7 +1417,7 @@ body {
 
     <script>
         window.testData = {
-            stats: {"tests":2,"passes":2,"failures":0,"pending":0,"duration":22579,"failedHooks":0,"flaky":0,"artifacts":0},
+            stats: {"tests":1,"passes":1,"failures":0,"pending":0,"duration":9497,"failedHooks":0,"flaky":0,"artifacts":0},
             history: []
         };
     </script>

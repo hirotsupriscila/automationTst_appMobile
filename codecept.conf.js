@@ -15,7 +15,7 @@ setCommonPlugins();
 /** @type {CodeceptJS.MainConfig} */
 exports.config = {
   name: 'automationTst_appMobile',
-  tests: './*_test.js',
+//  tests: './*_test.js',
   output: './output',
   helpers: {
     Appium: {
@@ -35,20 +35,41 @@ exports.config = {
   },
   include: {
     I: './steps_file.js',
-    login_page: "./pages/login_page.js",
-    home_page: "./pages/home_page.js",
+    login_page: './pages/login_page.js',
+    home_page: './pages/home_page.js',
+    generic_page: './pages/generic_page.js'
   },
-  bootstrap: null,
   mocha: {},
+  //bootstrap: './server/server.js',
+  //teardown: './server/server.js',  
+  hooks: [],
+  gherkin: {
+    features: './features/*.feature',
+    steps: ['./step_definitions/steps.js']
+  },
   plugins: {
+    screenshotOnFail: {
+      enabled: true
+    },
     retryFailedStep: {
       enabled: true
     },
     htmlReporter: {
       enabled: true
     },
-    screenshotOnFail: {
+    eachElement: {
       enabled: true
+    },
+    pauseOnFail: {}
+  },
+  stepTimeout: 0,
+  stepTimeoutOverride: [{
+      pattern: 'wait.*',
+      timeout: 0
+    },
+    {
+      pattern: 'amOnPage',
+      timeout: 0
     }
-  }
+  ]
 }

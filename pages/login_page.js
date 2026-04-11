@@ -15,23 +15,27 @@ module.exports = {
     lognFail:'~lognFail'
   },
 
-  doLogin(email, password) {
-    I.click(this.fields.email);
-    I.clearField(this.fields.email);
-    I.appendField(this.fields.email, email);    
-    I.fillField(this.fields.password, password)
-    //click enter
-    I.tap(this.buttons.enter)
- 
-  },
-
-  loginWait(time) {
-    I.waitForElement(this.messages.lognFail, time)
-  
-   },
 
    checkLoginError() {
     I.seeElement(this.messages.lognFail)
   
-   }
-}
+   },
+
+   writeLogin(email) {
+      I.retry(4).click(this.fields.email); //Ele tenta ate 4x
+      I.clearField(this.fields.email);
+      I.appendField(this.fields.email, email);  
+
+    },
+
+    writePassword(password) {
+      I.appendField(this.fields.password, password);  
+       
+    },
+
+    clickEntrar() {
+      I.tap(this.buttons.enter)
+
+    }
+
+  }

@@ -15,4 +15,4 @@ node_modules
 *.iml
 *.ipr
 
-./output
+./output/*

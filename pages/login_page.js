@@ -15,7 +15,6 @@ module.exports = {
     loginFail:'~lognFail'
   },
 
-
    checkLoginError() {
     // I.see('Erro no login!', this.messages.loginFail); // faz o assert verificando o texto exato - Implementado apenas no android
     I.seeElement(this.messages.loginFail)

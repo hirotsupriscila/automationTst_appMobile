@@ -8,5 +8,10 @@ module.exports = {
 
   seeElement(element) {
     I.seeElement(element);
+  },
+
+  waitApp(time) {
+    I.wait(time); // pausa 
   }
+
 };

@@ -12,12 +12,13 @@ module.exports = {
   },
 
   messages:{
-    lognFail:'~lognFail'
+    loginFail:'~lognFail'
   },
 
 
    checkLoginError() {
-    I.seeElement(this.messages.lognFail)
+    // I.see('Erro no login!', this.messages.loginFail); // faz o assert verificando o texto exato - Implementado apenas no android
+    I.seeElement(this.messages.loginFail)
   
    },
 
@@ -37,5 +38,4 @@ module.exports = {
       I.tap(this.buttons.enter)
 
     }
-
   }

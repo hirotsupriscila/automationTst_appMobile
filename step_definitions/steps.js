@@ -1,8 +1,8 @@
 const { I, login_page, home_page, generic_page } = inject();
 
-Given('I fill email', () => {
+Given('I fill email {string}', (email) => {
 // usa o método da page object
-  login_page.writeLogin('teste@teste.com'); 
+  login_page.writeLogin(email); 
 
 });
 
@@ -18,14 +18,23 @@ When('I tap on Entrar', () => {
 
 });
 
-Then('I wait for element', () => {
+Then('I wait for element in home', () => {
   // aguardar até que o botão "Salvar" esteja visível
   generic_page.waitForElement('~salvar', 2)
 
 });
 
-Then('I see the Salvar button', () => {
+Then('I see the Salvar button in home', () => {
   // validação na home_page
   generic_page.seeElement('~salvar')
 
 });
+
+Then('I check msg fail in login', () => {
+  // validação erro no login
+  generic_page.waitApp(1)
+  login_page.checkLoginError()
+
+});
+
+
